@@ -24,6 +24,15 @@
       },
       "versions": [
         {
+          "version": "1.66",
+          "buildVersion": "66",
+          "date": "2026-11-29",
+          "localizedDescription": "お店の領収メールから品目を読み取るように変更。マクドナルドのモバイルオーダーはセット単位で登録。",
+          "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.66/Kakeibo.ipa",
+          "size": 1400332,
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.65",
           "buildVersion": "65",
           "date": "2026-11-27",
@@ -483,11 +492,11 @@
           "minOSVersion": "27.0"
         }
       ],
-      "version": "1.65",
-      "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.65/Kakeibo.ipa",
-      "size": 1396493,
-      "versionDate": "2026-11-27",
-      "versionDescription": "ロック画面ウィジェットを Card と Cash の3行に変更。ウィジェットから引き落とし日を削除。"
+      "version": "1.66",
+      "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.66/Kakeibo.ipa",
+      "size": 1400332,
+      "versionDate": "2026-11-29",
+      "versionDescription": "お店の領収メールから品目を読み取るように変更。マクドナルドのモバイルオーダーはセット単位で登録。"
     }
   ],
   "news": []
