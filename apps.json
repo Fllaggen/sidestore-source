@@ -24,6 +24,15 @@
       },
       "versions": [
         {
+          "version": "1.67",
+          "buildVersion": "67",
+          "date": "2026-12-03",
+          "localizedDescription": "品目が1つの手入力や共有からの登録でも立て替えにできるように変更。品目の行を右へスワイプしても立て替えにできる。",
+          "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.67/Kakeibo.ipa",
+          "size": 1410061,
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.66",
           "buildVersion": "66",
           "date": "2026-11-29",
@@ -492,11 +501,11 @@
           "minOSVersion": "27.0"
         }
       ],
-      "version": "1.66",
-      "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.66/Kakeibo.ipa",
-      "size": 1400332,
-      "versionDate": "2026-11-29",
-      "versionDescription": "お店の領収メールから品目を読み取るように変更。マクドナルドのモバイルオーダーはセット単位で登録。"
+      "version": "1.67",
+      "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.67/Kakeibo.ipa",
+      "size": 1410061,
+      "versionDate": "2026-12-03",
+      "versionDescription": "品目が1つの手入力や共有からの登録でも立て替えにできるように変更。品目の行を右へスワイプしても立て替えにできる。"
     }
   ],
   "news": []
