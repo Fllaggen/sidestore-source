@@ -24,6 +24,15 @@
       },
       "versions": [
         {
+          "version": "1.68",
+          "buildVersion": "68",
+          "date": "2026-12-10",
+          "localizedDescription": "帳簿・口座・編集・ウィジェット・共有画面の大きな金額表示と見出しの字間を詰め、視認性を調整。",
+          "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.68/Kakeibo.ipa",
+          "size": 1412957,
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.67",
           "buildVersion": "67",
           "date": "2026-12-03",
@@ -501,11 +510,11 @@
           "minOSVersion": "27.0"
         }
       ],
-      "version": "1.67",
-      "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.67/Kakeibo.ipa",
-      "size": 1410061,
-      "versionDate": "2026-12-03",
-      "versionDescription": "品目が1つの手入力や共有からの登録でも立て替えにできるように変更。品目の行を右へスワイプしても立て替えにできる。"
+      "version": "1.68",
+      "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.68/Kakeibo.ipa",
+      "size": 1412957,
+      "versionDate": "2026-12-10",
+      "versionDescription": "帳簿・口座・編集・ウィジェット・共有画面の大きな金額表示と見出しの字間を詰め、視認性を調整。"
     }
   ],
   "news": []
