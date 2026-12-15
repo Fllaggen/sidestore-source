@@ -24,6 +24,15 @@
       },
       "versions": [
         {
+          "version": "1.69",
+          "buildVersion": "69",
+          "date": "2026-12-15",
+          "localizedDescription": "確認の欄のメールの利用に追加のボタンを付け、1回押せば支出として登録できるように変更。",
+          "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.69/Kakeibo.ipa",
+          "size": 1413559,
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.68",
           "buildVersion": "68",
           "date": "2026-12-10",
@@ -510,11 +519,11 @@
           "minOSVersion": "27.0"
         }
       ],
-      "version": "1.68",
-      "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.68/Kakeibo.ipa",
-      "size": 1412957,
-      "versionDate": "2026-12-10",
-      "versionDescription": "帳簿・口座・編集・ウィジェット・共有画面の大きな金額表示と見出しの字間を詰め、視認性を調整。"
+      "version": "1.69",
+      "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.69/Kakeibo.ipa",
+      "size": 1413559,
+      "versionDate": "2026-12-15",
+      "versionDescription": "確認の欄のメールの利用に追加のボタンを付け、1回押せば支出として登録できるように変更。"
     }
   ],
   "news": []
