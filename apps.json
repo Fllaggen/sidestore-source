@@ -24,6 +24,15 @@
       },
       "versions": [
         {
+          "version": "1.70",
+          "buildVersion": "70",
+          "date": "2026-12-16",
+          "localizedDescription": "支出の記録をGitHubのprivateリポジトリへ自動で書き出す機能を追加。設定の「書き出し」からリポジトリ名とトークンを入れる。",
+          "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.70/Kakeibo.ipa",
+          "size": 1488788,
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.69",
           "buildVersion": "69",
           "date": "2026-12-15",
@@ -519,11 +528,11 @@
           "minOSVersion": "27.0"
         }
       ],
-      "version": "1.69",
-      "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.69/Kakeibo.ipa",
-      "size": 1413559,
-      "versionDate": "2026-12-15",
-      "versionDescription": "確認の欄のメールの利用に追加のボタンを付け、1回押せば支出として登録できるように変更。"
+      "version": "1.70",
+      "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.70/Kakeibo.ipa",
+      "size": 1488788,
+      "versionDate": "2026-12-16",
+      "versionDescription": "支出の記録をGitHubのprivateリポジトリへ自動で書き出す機能を追加。設定の「書き出し」からリポジトリ名とトークンを入れる。"
     }
   ],
   "news": []
