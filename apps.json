@@ -24,6 +24,15 @@
       },
       "versions": [
         {
+          "version": "1.73",
+          "buildVersion": "73",
+          "date": "2026-12-18",
+          "localizedDescription": "大きな金額の文字を本文と同じ色に変更。ライトで緑の数字が浮いて見えないようにした。",
+          "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.73/Kakeibo.ipa",
+          "size": 1501571,
+          "minOSVersion": "27.0"
+        },
+        {
           "version": "1.72",
           "buildVersion": "72",
           "date": "2026-12-17",
@@ -546,11 +555,11 @@
           "minOSVersion": "27.0"
         }
       ],
-      "version": "1.72",
-      "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.72/Kakeibo.ipa",
-      "size": 1501567,
-      "versionDate": "2026-12-17",
-      "versionDescription": "設定に外観モードを追加。帳簿や入力の画面がiPhoneの外観モードに従うように変更。ライトかダークに固定することもできる。撮影の画面はいつも暗いまま。"
+      "version": "1.73",
+      "downloadURL": "https://github.com/Fllaggen/sidestore-source/releases/download/kakeibo-1.73/Kakeibo.ipa",
+      "size": 1501571,
+      "versionDate": "2026-12-18",
+      "versionDescription": "大きな金額の文字を本文と同じ色に変更。ライトで緑の数字が浮いて見えないようにした。"
     }
   ],
   "news": []
